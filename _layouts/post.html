@@ -1,0 +1,21 @@
+---
+layout: base
+---
+
+<article role="main">
+  <header>
+    <h1>
+      <a href="{{ page.url }}">
+        {{ page.title | smartify }}
+      </a>
+    </h1>
+
+    {% if page.date %}
+      <time datetime="{{ page.date | date: "%Y-%m-%d" }}">
+        {{ page.date | date: "%B %-d, %Y" }}
+      </time>
+    {% endif %}
+  </header>
+
+  {{ content }}
+</article>
